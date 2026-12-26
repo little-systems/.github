@@ -37,7 +37,7 @@ No grand ambitions to reinvent everything. Just good ideas, thoughtfully made.
 ## Find us
 
 - [GitHub](https://github.com/little-systems)
-- [Contact](mailto:hello@littlesystems.dev)
+- [Contact](mailto:littlesystems.team@gmail.com)
 
 ---
 
