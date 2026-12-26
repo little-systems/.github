@@ -11,7 +11,7 @@ We believe good software doesn't have to be complicated, and small ideas can mak
 ### Bloom
 A little desktop companion, built to make your Windows experience feel more like yours.
 
-- [Website](https://bloom.example.com)
+- [Website](https://bloom.sehaz.space)
 - [Source code](https://github.com/little-systems/bloom)
 
 ### Bloom for macOS
